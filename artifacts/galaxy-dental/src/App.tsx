@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
+import clinicPhoto from "@assets/galaxy-dental-clinic-udaipur-rajasthan-qvsnxiqm52-A3QO9eojrWHl_1775712670442.jpg";
 import {
   Phone, MessageCircle, MapPin, Clock, Menu, X, ChevronDown, ChevronUp, Star,
   CheckCircle, ArrowRight, Calendar, Users, Award, ShieldCheck, ChevronLeft, ChevronRight,
@@ -24,7 +25,7 @@ const WA_URL = `https://wa.me/${CLINIC_DATA.phone.replace('+', '')}?text=${encod
 const IMAGES = {
   hero: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1920&q=80",
   doctor: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&q=80",
-  clinic: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80",
+  clinic: clinicPhoto,
   teeth: "https://images.unsplash.com/photo-1588776814546-1ffbb0db1e8b?w=600&q=80",
   implant: "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600&q=80",
 };
@@ -504,8 +505,13 @@ const HomeTab = ({ setTab }: { setTab: (tab: string) => void }) => {
       <section className="py-20 bg-[#F9FAFB]">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="rounded-2xl overflow-hidden shadow-lg h-[400px]">
-              <iframe src={CLINIC_DATA.mapEmbed} width="100%" height="100%" style={{border:0}} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Google Map"></iframe>
+            <div className="space-y-4">
+              <div className="rounded-2xl overflow-hidden shadow-lg h-[280px]">
+                <img src={IMAGES.clinic} alt="Galaxy Dental Clinic exterior, Hiran Magri Udaipur" className="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div className="rounded-2xl overflow-hidden shadow-lg h-[200px]">
+                <iframe src={CLINIC_DATA.mapEmbed} width="100%" height="100%" style={{border:0}} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Google Map"></iframe>
+              </div>
             </div>
             <div className="space-y-8">
               <h2 className="font-serif text-3xl font-bold text-[#0D3B6E]">Find Us in Udaipur</h2>
@@ -813,6 +819,20 @@ const DoctorTab = ({ setTab }: { setTab: (tab: string) => void }) => {
         </div>
       </div>
 
+      {/* Clinic Exterior */}
+      <div className="py-16 bg-[#F9FAFB]">
+        <div className="container mx-auto px-4 max-w-5xl">
+          <div className="text-center mb-10">
+            <h2 className="font-serif text-3xl font-bold text-[#0D3B6E]">Our Clinic in Udaipur</h2>
+            <p className="text-gray-600 mt-3">Located in Hiran Magri, Sector 3 — easily accessible and welcoming</p>
+          </div>
+          <div className="rounded-3xl overflow-hidden shadow-2xl">
+            <img src={IMAGES.clinic} alt="Galaxy Dental Clinic and Implant Centre exterior, Hiran Magri Udaipur" className="w-full h-[420px] object-cover object-center" loading="lazy" />
+          </div>
+          <p className="text-center text-gray-500 text-sm mt-4">217, Vikas Hospital Link Road, Sector 3, Hiran Magri, Udaipur, Rajasthan 313002</p>
+        </div>
+      </div>
+
       {/* Personal Message */}
       <div className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-3xl text-center">
@@ -974,8 +994,15 @@ const ContactTab = () => {
         </div>
       </div>
 
+      {/* Clinic Photo */}
+      <div className="w-full mt-8">
+        <div className="rounded-3xl overflow-hidden shadow-xl mx-4 md:mx-8">
+          <img src={IMAGES.clinic} alt="Galaxy Dental Clinic exterior Udaipur" className="w-full h-[300px] object-cover object-center" loading="lazy" />
+        </div>
+      </div>
+
       {/* Full Width Map */}
-      <div className="w-full h-[500px] mt-8 bg-gray-200">
+      <div className="w-full h-[400px] mt-6 bg-gray-200">
         <iframe src={CLINIC_DATA.mapEmbed} width="100%" height="100%" style={{border:0}} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Google Map Full"></iframe>
       </div>
     </div>
