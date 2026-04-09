@@ -16,6 +16,18 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Galaxy Dental Clinic Website (`artifacts/galaxy-dental`)
+- **Type**: React + Vite (presentation-only, no backend)
+- **Preview path**: `/`
+- **Description**: High-converting patient acquisition website for Galaxy Dental Clinic and Implant Centre, Udaipur
+- **Tech**: React 18, Tailwind CSS, Framer Motion, Lucide React icons
+- **Fonts**: Playfair Display (headings), Inter (body)
+- **Navigation**: Tab-based (useState) with 4 views: Home, Services, Doctor, Contact
+- **Features**: WhatsApp booking integration, click-to-call, Google Maps embed, FAQ accordion, testimonials, before/after slider, count-up animations, floating WhatsApp button, mobile sticky CTA bar
+- **SEO**: JSON-LD schema, OG tags, meta description
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages

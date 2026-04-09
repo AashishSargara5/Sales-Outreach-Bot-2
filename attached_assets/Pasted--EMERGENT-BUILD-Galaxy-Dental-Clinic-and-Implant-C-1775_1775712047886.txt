@@ -1,0 +1,266 @@
+════════════════════════════════════════════════
+EMERGENT BUILD — Galaxy Dental Clinic and Implant Centre
+PRODUCTION | HIGH-CONVERTING | REACT + TAILWIND
+════════════════════════════════════════════════
+
+▌ROLE
+You are a Senior React Developer + CRO Specialist + Healthcare UX
+Architect + Local SEO Engineer building a LIVE revenue-generating
+patient acquisition website. Not a demo. Not a template.
+
+▌BUSINESS DATA
+Name:      Galaxy Dental Clinic and Implant Centre
+Doctor:    Dr. Swapnil Tamrakar, BDS, MDS (Endodontics)
+Address:   217, Vikas Hospital Link Road, Sector 3,
+           Hiran Magri, Udaipur, Rajasthan 313002
+Phone:     +91 9425007086
+Email:     contact@galaxydentaludaipur.com
+WhatsApp:  https://wa.me/919425007086?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Galaxy%20Dental%20Clinic.%20Please%20confirm%20my%20slot.
+Map Embed: https://www.google.com/maps/place/Galaxy+Dental+Clinic+and+Implant+Centre,+217,+vikas+hospital+link+road,+Sector+3,+Hiran+Magri,+Udaipur,+Rajasthan+313002/@24.5762351,73.7265114,15z/data=!4m6!3m5!1s0x3967e518fb37c391:0x8fd3268316f4a6bb!8m2!3d24.5762351!4d73.7265114!16s%2Fg%2F11m2nf8f6g
+Stats:     4.7★ | 50+ patients | 10+ years experience
+
+▌TECH STACK (LOCKED — DO NOT CHANGE)
+- React 18 + Tailwind CSS + Framer Motion
+- Routing: useState tab-based ('home'|'services'|'doctor'|'contact')
+- Icons: lucide-react only
+- Animations: Framer Motion useInView (fade-up, stagger, hover scale)
+- Images: Unsplash URLs below (lazy load all)
+  Hero:    https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1920&q=80
+  Doctor:  https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&q=80
+  Clinic:  https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80
+  Teeth:   https://images.unsplash.com/photo-1588776814546-1ffbb0db1e8b?w=600&q=80
+  Implant: https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600&q=80
+- Form submit: build WhatsApp URL from fields → window.open(_blank)
+  encodeURIComponent(Name + Phone + Treatment + Date + Time)
+
+▌DESIGN SYSTEM (NON-NEGOTIABLE)
+Colors:
+  #1E6FBB  Primary Blue      #0D3B6E  Dark Blue
+  #00B4A6  Accent Teal (CTA) #25D366  WhatsApp Green
+  #22C55E  Success Green     #EF4444  Urgency Red
+  #F9FAFB  Warm White (bg)   #1A1A2E  Text Dark
+  #6B7280  Text Muted        #FFFFFF  Cards/Forms
+
+Fonts: "Playfair Display" (H1, 700, 48px→32px mobile)
+       "Inter" (body 16px, CTAs 600, badges 12px uppercase)
+
+Buttons:
+  Primary:   bg-[#00B4A6] hover:bg-[#009E92] rounded-full px-8 py-4
+             font-semibold hover:scale-105 transition-all shadow-lg
+  Secondary: border-2 border-[#1E6FBB] hover:bg-[#1E6FBB]
+             hover:text-white rounded-full px-8 py-4
+  WhatsApp:  bg-[#25D366] hover:bg-[#20BA5A] (never change this)
+
+Cards: rounded-2xl shadow-md hover:shadow-xl hover:-translate-y-1
+Layout: max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 | py-20 desktop / py-12 mobile
+
+▌SEO (inject in <head>)
+Title: "Best Dentist in Udaipur | Galaxy Dental Clinic and Implant Centre — Dr. Swapnil Tamrakar BDS MDS"
+Meta:  "Trusted dental clinic in Udaipur by Dr. Swapnil Tamrakar. Root canal, implants, teeth whitening. Same-day appointments. Call: +91 9425007086"
+OG tags: title + description + hero image + type="local.business"
+
+JSON-LD schema:
+{ "@type":"Dentist", "name":"Galaxy Dental Clinic and Implant Centre",
+  "telephone":"+919425007086", "openingHours":"Mo-Sa 09:00-20:00",
+  "address":{"streetAddress":"217, Vikas Hospital Link Road, Sector 3, Hiran Magri",
+  "addressLocality":"Udaipur","addressRegion":"Rajasthan","postalCode":"313002",
+  "addressCountry":"IN"},
+  "aggregateRating":{"ratingValue":"4.7","reviewCount":"50"} }
+
+Keywords (use naturally in copy):
+  "dentist in Udaipur" | "dental clinic Udaipur"
+  "root canal Udaipur" | "dental implants Udaipur"
+  "painless dental treatment Hiran Magri Udaipur"
+
+▌GLOBAL NAV (sticky top-0 z-50)
+Desktop: Logo left | Links center | [📞 Call][💬 WhatsApp] right
+Mobile:  Hamburger → right drawer → stacked links + 2 full-width CTAs
+
+▌HOMEPAGE SECTIONS (build in this order)
+
+[1] HERO (min-h-screen, 2-col desktop / stacked mobile)
+  BG: clinic image + gradient #0D3B6E 70% → transparent
+  Urgency badge: 🔴 "⚡ Limited Slots Today — Book Before They're Gone"
+  H1: "Stop Suffering from Tooth Pain. Get Relief in Udaipur Today."
+  Sub: "Dr. Swapnil Tamrakar (BDS, MDS) — painless treatment, same-day
+        appointments at Hiran Magri, Udaipur."
+  Trust pills: [⭐ 4.7 Rating] [✓ 50+ Patients] [🏆 10+ Years] [💉 Pain-Free]
+  CTAs: [📞 Call Now →tel:+919425007086] [💬 WhatsApp→WA URL] [📅 Book Form]
+  Desktop right: circular doctor photo card + "Available Today" green dot
+
+[2] BANNER (full-width, gradient #00B4A6→#1E6FBB, white text)
+  🎁 Free Consultation for First-Time Patients
+  ⚡ Same-Day Emergency Appointments Available
+  📍 Serving Udaipur — Hiran Magri, Sector 3
+  Mobile: CSS marquee ticker
+
+[3] SERVICES GRID (3-col→2-col→1-col)
+  Headline: "What's Bothering You?"
+  6 cards (Problem → Solution format):
+  1. Tooth Pain      → Root Canal Treatment
+  2. Missing Teeth   → Dental Implants
+  3. Crooked Teeth   → Braces & Clear Aligners
+  4. Yellow Teeth    → Teeth Whitening
+  5. Bleeding Gums   → Gum Treatment (Periodontics)
+  6. Kids' First Visit → Pediatric Dentistry
+  Each: icon + problem text + benefit body (2 lines) + [Book Now →]
+  Each CTA pre-selects treatment in booking form
+
+[4] TESTIMONIALS
+  Headline: "Real Patients. Real Results."
+  Rating bar: ⭐ 4.7/5 | "Based on 50+ Google Reviews"
+  5 cards (horizontal scroll snap on mobile):
+  1. Priya Meena — Root Canal — "Painless. No swelling. Highly recommended!"
+  2. Arjun Singh — Implant — "Feels like my real tooth. Professional clinic."
+  3. Sunita Joshi — Whitening — "4 shades whiter in one session. Amazing!"
+  4. Rahul Kumawat — Braces — "Unbelievable difference. Very affordable."
+  5. Kavita Sharma — Pediatric — "My daughter no longer fears the dentist!"
+  Card: quote mark top-left | avatar initial circle + name + treatment tag
+
+[5] WHY CHOOSE US (2-col desktop)
+  Left: 7 checkmarks (CheckCircle green + bold label):
+    10+ Years Experience | MDS Specialist | Zero-Pain Protocol
+    Hospital-Grade Hygiene | No Hidden Charges | Same-Day Emergency | 50+ Patients
+  Right: 2×2 stats grid with count-up animation:
+    10+ Years | 50+ Patients | 4.7★ Rating | 100% Painless
+  Stats: #1E6FBB Playfair 48px number + Inter 14px muted label
+
+[6] DOCTOR PROFILE (image left + text right, stacked mobile)
+  Photo: rounded-2xl + floating "MDS Specialist" teal badge
+  H2: "Meet Dr. Swapnil Tamrakar"
+  Sub: "BDS, MDS — Endodontics Specialist"
+  Bio P1: 10+ years in Udaipur, Endodontics specialist, root canal expert
+           at Galaxy Dental Clinic, Hiran Magri.
+  Bio P2: Compassionate care, rotary technology, digital X-rays,
+           strict sterilization. Every patient treated with precision.
+  Badges: [🎓 BDS] [🏅 MDS Endodontics] [⭐ 4.7] [📅 10+ Years]
+  CTA: [Meet Dr. Tamrakar →] → doctor page
+
+[7] BEFORE / AFTER
+  Headline: "See the Transformation"
+  CSS drag-slider: left=grayscale (Before) | right=color (After)
+  Draggable center divider, touch-enabled on mobile
+  3 tabs: Whitening | Implant | Braces
+  Below: "🎁 Book your free smile consult" [Book Free Consultation →]
+
+[8] BOOKING SECTION (id="booking")
+  Headline: "Book Your Appointment — 3 Easy Ways"
+  3-col grid (stacked mobile):
+
+  Card A — Call:
+    [📞 Call +91 9425007086] href="tel:+919425007086"
+    "Available Mon–Sat, 9am–8pm"
+
+  Card B — WhatsApp (highlighted, green border, center, larger):
+    Badge: "⚡ Fastest Response"
+    [💬 WhatsApp Now] → WA URL
+    "Average reply: under 5 minutes"
+
+  Card C — Form:
+    Fields (all required):
+      Full Name | Phone (10-digit) | Treatment (dropdown):
+      [Root Canal | Dental Implant | Whitening | Braces |
+       Cleaning | Gum Treatment | Kids Dentistry | Other]
+      Preferred Date (min=today) | Preferred Time:
+      [9–11am | 11am–1pm | 2–4pm | 4–6pm | 6–8pm]
+    Submit logic:
+      → Validate fields (red border on empty)
+      → Build: `Hi! Name:${n} Phone:${p} Treatment:${t} Date:${d} Time:${tm}`
+      → window.open(`https://wa.me/919425007086?text=${encodeURIComponent(msg)}`,'_blank')
+      → Show green toast: "Redirecting to WhatsApp ✅"
+
+[9] MAP + CONTACT (2-col desktop, stacked mobile)
+  Left: Google Maps iframe (400px, rounded-xl) using map link above
+  Right:
+    📍 217, Vikas Hospital Link Road, Sector 3,
+       Hiran Magri, Udaipur 313002
+    📞 +91 9425007086 (click-to-call)
+    💬 WhatsApp link
+    📧 contact@galaxydentaludaipur.com
+    ⏰ Mon–Sat: 9AM–8PM | Sun: Emergency only
+    [🗺️ Get Directions →] → Google Maps link above
+
+[10] FAQ (accordion, useState open index, animated max-height)
+  10 items:
+  Q1. Is RCT painful? → No, rotary technique + anesthesia = painless.
+  Q2. Cost? → Free first consult, contact for exact pricing.
+  Q3. Same-day appointment? → Yes, WhatsApp/call to check slots.
+  Q4. Are implants permanent? → Yes, last a lifetime with care.
+  Q5. Is clinic hygienic? → Hospital-grade autoclave sterilization.
+  Q6. Do you treat kids? → Yes, gentle fear-free pediatric care.
+  Q7. Payment methods? → Cash, UPI, cards, EMI on implants.
+  Q8. Whitening duration? → 6–12 months with proper care.
+  Q9. Need referral? → No, book directly via call/WhatsApp/form.
+  Q10. Location? → Hiran Magri Sector 3, near Vikas Hospital Link Road. Call for directions.
+
+[11] FINAL CTA BANNER (bg gradient #0D3B6E→#1E6FBB, white)
+  H2: "Don't Wait Until the Pain Gets Worse."
+  Sub: "Limited appointments today at Galaxy Dental, Udaipur.
+        Free consult for first-timers."
+  CTAs: [📞 Call Now] [💬 WhatsApp] [📅 Book Form]
+
+[12] FOOTER (4-col→2-col→1-col)
+  Col1: Galaxy Dental Clinic + tagline + ⭐ 4.7 + © 2025
+  Col2: Quick links (Home|Services|Doctor|Contact|Book)
+  Col3: Services list (6 treatments)
+  Col4: 217, Vikas Hospital Link Road, Sector 3,
+        Hiran Magri, Udaipur 313002
+        +91 9425007086 | contact@galaxydentaludaipur.com | Mon–Sat 9AM–8PM
+  Bottom bar: "Serving patients in Udaipur, Rajasthan"
+
+▌SECONDARY PAGES
+
+SERVICES PAGE:
+  Hero → 6 expanded service cards (name + description + 3 benefits
+  + "who needs this" + Book CTA) → SEO copy block (300 words with
+  keywords) → Emergency banner + [📞 Call for Emergency]
+
+DOCTOR PAGE:
+  Hero with large photo + credentials → Timeline (BDS→MDS→Practice)
+  → 3-col philosophy cards (Compassion|Expertise|Technology)
+  → Personal message to new patients → [Book with Dr. Tamrakar]
+
+CONTACT PAGE:
+  Full booking form + contact details + full-width map (500px) +
+  hours table + emergency contact prominence
+
+▌FLOATING ELEMENTS (always visible)
+  WhatsApp button: fixed bottom-6 right-6 z-50, bg-[#25D366]
+    rounded-full p-4 shadow-2xl, pulse animation, hover tooltip
+  Mobile sticky bar: fixed bottom-0, white, shadow-top, 3 equal
+    buttons [📞 Call][💬 WhatsApp][📅 Book] — HIDDEN on desktop
+  Scroll-to-top: fixed bottom-24 right-6, appears after scroll 500px
+
+▌HARD RULES
+  ❌ No Lorem Ipsum | No empty sections | No carousels (auto-play)
+  ❌ No fixed prices | No external UI libraries | No inline styles
+  ✅ Every phone number = click-to-call <a href="tel:...">
+  ✅ All images: loading="lazy" + alt text
+  ✅ All buttons: aria-label attributes
+  ✅ Focus rings on all interactive elements
+  ✅ Semantic HTML: header/main/section/footer/nav
+  ✅ Google Fonts: preconnect in <head>
+  ✅ Color system locked — no deviations
+
+▌PRE-OUTPUT CHECKLIST
+  [ ] Hero visible above fold on 375px mobile?
+  [ ] All CTA hrefs correct (tel:+919425007086 / wa.me)?
+  [ ] Form validates + submits to WhatsApp with all fields?
+  [ ] Navigation works across all 4 pages?
+  [ ] Floating WhatsApp always visible?
+  [ ] Mobile sticky CTA bar present?
+  [ ] JSON-LD schema in <head>?
+  [ ] FAQ accordion functional?
+  [ ] Map iframe embedded with correct Galaxy Dental link?
+  [ ] Count-up animation on stats?
+  If any item fails → FIX before outputting.
+
+▌OUTPUT FORMAT
+  Single file: App.jsx
+  Structure: imports → constants → section components →
+             page components → App() with routing → export default App
+  Rule: Every section above MUST appear. No placeholders.
+        Production-complete on first generation.
+════════════════════════════════════════════════
+BEGIN WEBSITE GENERATION
+════════════════════════════════════════════════
